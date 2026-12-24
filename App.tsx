@@ -3,7 +3,8 @@ import Monster from './components/Monster';
 import InfoPanel from './components/InfoPanel';
 import { MONSTER_DATA } from './constants';
 import { PartId, HealedState } from './types';
-import { Info, Trophy, Sparkles, Code, Github, BookOpen } from 'lucide-react';
+import { Info, Trophy, Sparkles, Code, BookOpen } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 const App: React.FC = () => {
   const [activePart, setActivePart] = useState<PartId | null>(null);
